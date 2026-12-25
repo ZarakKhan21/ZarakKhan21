@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1280 320" role="img" aria-label="Zarak Khan, Full Stack Developer, AI and ML">
+  <rect width="1280" height="320" rx="16" fill="#0c1c35"/>
+  <rect x="72" y="84" width="6" height="152" rx="3" fill="#6fe0f0"/>
+  <g font-family="'Segoe UI', Helvetica, Arial, sans-serif">
+    <text x="106" y="142" font-size="68" font-weight="700" fill="#ffffff">Zarak Khan</text>
+    <text x="108" y="190" font-size="30" font-weight="600" fill="#6fe0f0">Full Stack Developer | AI/ML</text>
+    <text x="108" y="230" font-size="23" fill="#b7c3d6">Web apps and machine learning, from the interface to the API</text>
+  </g>
+  <g font-family="Consolas, Menlo, monospace" font-size="20" fill="#d6dde8">
+    <g fill="#13294b" stroke="#2c4a78">
+      <rect x="940" y="78" width="122" height="44" rx="8"/><rect x="1076" y="78" width="140" height="44" rx="8"/>
+      <rect x="940" y="138" width="122" height="44" rx="8"/><rect x="1076" y="138" width="140" height="44" rx="8"/>
+      <rect x="940" y="198" width="122" height="44" rx="8"/><rect x="1076" y="198" width="140" height="44" rx="8"/>
+    </g>
+    <g text-anchor="middle">
+      <text x="1001" y="107">React</text><text x="1146" y="107">TypeScript</text>
+      <text x="1001" y="167">Node.js</text><text x="1146" y="167">PostgreSQL</text>
+      <text x="1001" y="227">Python</text><text x="1146" y="227">FastAPI</text>
+    </g>
+  </g>
+</svg>
