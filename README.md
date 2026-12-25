@@ -42,6 +42,8 @@ I'm a full stack developer and software engineering graduate from COMSATS. I bui
 
 ## Skills
 
+![How my projects fit together: a React and TypeScript interface, a Node.js or FastAPI service, then a PostgreSQL database and AI models](assets/flow.svg)
+
 | Area | What I use |
 |---|---|
 | **Frontend** | React, TypeScript, JavaScript, Tailwind CSS, HTML, CSS |
